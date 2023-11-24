@@ -1,0 +1,3 @@
+Welcome to the **sit-environment** wiki!
+
+The purpose of this project is to provide a generic mechanism to bring up a clustered [Samba](https://www.samba.org/) test environment for different file systems, both local and distributed. It is built with the help of various [Ansible](https://www.ansible.com/) playbooks and is capable of creating and provisioning required number of nodes as servers and clients. Its highly modular design makes it easier to integrate and switch between alternate methods to achieve a particular goal. Finally a wide variety of tests can be run against such an environment with its plug-and-play approach.
