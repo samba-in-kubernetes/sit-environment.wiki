@@ -30,7 +30,7 @@ While you are at a specific Jenkins job details page you could look through what
    > Please note that these are kept only for a week due to other storage constraints.
 
 #### Handling spurious failures
-There are situations where we may encounter network issues and other unexpected glitches resulting in an early exit and corresponding test run failure. In order to circumvent such problems we have introduced mechanisms to re-trigger tests manually with required permissions. Please refer the next section [How to re-trigger tests?](#how-to-re-trigger-tests)".
+There are situations where we may encounter network issues and other unexpected glitches resulting in an early exit and corresponding test run failure. In order to circumvent such problems we have introduced mechanisms to re-trigger tests manually with required permissions. Please refer the next section [How to re-trigger tests?](#how-to-re-trigger-tests).
 
 #### How to re-trigger tests?
 We make use of GitHub comments on pull request to retry failed test runs. It is as simple as putting a comment in the following format:
@@ -49,4 +49,4 @@ OR
 
 `/test all`
 
-> Please keep in mind the expected delay as explained in section "[How and when are tests triggered?](#how-and-when-are-tests-triggered)"
+> Please keep in mind the expected delay as explained in section [How and when are tests triggered?](#how-and-when-are-tests-triggered)
